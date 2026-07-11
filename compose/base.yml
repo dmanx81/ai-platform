@@ -1,0 +1,12 @@
+name: ai-platform
+
+networks:
+  public:
+    driver: bridge
+
+volumes:
+  caddy_data:
+  caddy_config:
+  openwebui_data:
+  qdrant_data:
+

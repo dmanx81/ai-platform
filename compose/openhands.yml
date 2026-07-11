@@ -1,0 +1,16 @@
+services:
+  openhands:
+    image: ghcr.io/openhands/openhands:1.8
+
+    restart: unless-stopped
+
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+
+    networks:
+      - ai-platform
+
+networks:
+  ai-platform:
+    external: true
+

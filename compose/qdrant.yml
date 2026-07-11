@@ -1,0 +1,19 @@
+services:
+  qdrant:
+    image: qdrant/qdrant:latest
+
+    restart: unless-stopped
+
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+    networks:
+      - ai-platform
+
+volumes:
+  qdrant_data:
+
+networks:
+  ai-platform:
+    external: true
+

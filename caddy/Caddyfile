@@ -1,0 +1,15 @@
+{
+    email dmanx81@gmail.com
+}
+
+ai.dritan.live {
+    reverse_proxy host.docker.internal:3011
+}
+
+openhands.dritan.live {
+    reverse_proxy host.docker.internal:3010
+}
+
+flowise.dritan.live {
+    reverse_proxy host.docker.internal:3000
+}

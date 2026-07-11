@@ -1,0 +1,19 @@
+services:
+  open-webui:
+    image: ghcr.io/open-webui/open-webui:main
+
+    restart: unless-stopped
+
+    volumes:
+      - openwebui_data:/app/backend/data
+
+    networks:
+      - ai-platform
+
+volumes:
+  openwebui_data:
+
+networks:
+  ai-platform:
+    external: true
+
